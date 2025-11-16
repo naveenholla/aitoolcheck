@@ -1,0 +1,17 @@
+//
+//  aitoolcheckTests.swift
+//  aitoolcheckTests
+//
+//  Created by naveen holla u on 16/11/25.
+//
+
+import Testing
+@testable import aitoolcheck
+
+struct aitoolcheckTests {
+
+    @Test func example() async throws {
+        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+    }
+
+}
